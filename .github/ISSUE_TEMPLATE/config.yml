@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar Vulnerabilidade de Segurança (Privado)
+    url: https://github.com/ecarllos/omini-key/security/advisories/new
+    about: Use este canal privado para qualquer falha de segurança (veja SECURITY.md).

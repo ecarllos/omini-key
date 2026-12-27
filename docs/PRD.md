@@ -23,6 +23,7 @@ O **OmniKey** nasce como um projeto **open-source, gratuito e voltado para a com
 ## 3. Escopo do MVP (v1)
 
 ### O que ENTRA na v1
+
 1. **Interface Web Local (`localhost`):** acesso simples e direto pelo navegador.
 2. **Cofre de Senhas (1 senha por item):**
    - Criar, editar, visualizar/esconder, copiar com **1 clique** e apagar itens;
@@ -39,19 +40,21 @@ O **OmniKey** nasce como um projeto **open-source, gratuito e voltado para a com
    - **Auto-lock / expiração de sessão em 5 minutos** para proteger o acesso caso o computador fique aberto.
 
 ### O que FICA DE FORA da v1
+
 - Aplicativo mobile nativo;
 - Extensão de navegador;
 - Preenchimento automático (autofill);
 - Compartilhamento de senhas com outras pessoas;
 - Pastas hierárquicas;
 - Múltiplas senhas dentro do mesmo item;
-- Verificação / recuperação por e-mail *(previsto para v2)*.
+- Verificação / recuperação por e-mail _(previsto para v2)_.
 
 ---
 
 ## 4. Critério de Pronto da v1
 
 A v1 do **OmniKey** será considerada pronta para publicação no GitHub e divulgação no LinkedIn quando:
+
 - [ ] Banco de dados, Back-end e Front-end estiverem funcionando integrados em `localhost`;
 - [ ] Todos os itens do escopo da v1 acima estiverem operando de ponta a ponta;
 - [ ] Qualquer pessoa com conhecimento mínimo conseguir clonar o repositório do GitHub e subir o projeto facilmente seguindo a documentação (ex.: Docker Compose + `README.md` claro).
