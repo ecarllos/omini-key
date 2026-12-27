@@ -1,0 +1,31 @@
+name: Sugestão de Funcionalidade
+description: Propor uma melhoria ou nova funcionalidade para o OmniKey
+title: '[Feature]: '
+labels: ['type: feat']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual problema essa sugestão resolve?
+      description: Descreva a dor ou necessidade real do usuário.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Como você imagina o funcionamento?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Alinhamento com o escopo do PRD
+      options:
+        - Faz parte do escopo da v1 (PRD)
+        - Evolução futura (v2+)
+        - Não tenho certeza
+    validations:
+      required: true
